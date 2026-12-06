@@ -8,7 +8,7 @@ const stamp = "2026-11-18T00:00:00.000Z";
 const client: Client = {
   id: "c1",
   firstName: "Test",
-  lastName: "Client",
+  lastName: "1",
   contacts: [],
   createdAt: stamp,
   updatedAt: stamp,
@@ -35,12 +35,12 @@ const invoice: Invoice = {
   invoiceNumber: "INV-0001",
   clientId: client.id,
   clientSnapshot: {
-    name: "Test Client",
+    name: "Test 1",
     contactLines: [""],
     addressLines: [],
     taxId: "",
   },
-  issuer: { name: "Test Studio", contactLines: [], addressLines: [], taxId: "" },
+  issuer: { name: "Test 2", contactLines: [], addressLines: [], taxId: "" },
   issueDate: stamp,
   dueDate: null,
   currency: "USD",
